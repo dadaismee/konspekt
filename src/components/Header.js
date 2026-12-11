@@ -67,7 +67,7 @@ const Header = ({ data, onButtonClick }) => {
             {link.name}
           </AnchorLinkEl>
         ))}
-		<Button to="#form" fontSize="20px" width="180px" height="40px" onAnchorLinkClick={() => { console.log('[Header] clicked'); if (onButtonClick) onButtonClick(); }}>Попробовать</Button>
+		<Button to="#form" fontSize="20px" width="180px" height="40px" onAnchorLinkClick={() => { console.log('[Header] clicked'); if (onButtonClick) onButtonClick(); }}>Описать задачу</Button>
       </Navbar>
     </Wrapper>
   );

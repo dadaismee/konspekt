@@ -23,6 +23,7 @@ const RequestForm = ({ pageData, grids, id, handleClick, selectedTariff, toggleG
       if (tariff.price === "по запросу" || tariff.price.startsWith("от ")) {
         return tariff.buyButtonText || "Отправить заявку";
       }
+			if (tariff.price == '') return "Отправить заявку";
       return `Начать за ${tariff.price}`;
   };
   const price = getTariffPrice(selectedTariff);
@@ -167,7 +168,7 @@ const RequestForm = ({ pageData, grids, id, handleClick, selectedTariff, toggleG
                     </option>
                   </InputSelect>}*/}
 
-                  {Boolean(type !== 'free') &&
+                  {Boolean(type !== 'free' && !tariff) &&
                   <InputSelect
                     name="Тариф"
                     {...register("tariff", {

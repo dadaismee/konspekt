@@ -20,6 +20,7 @@ import {
 	forBusiness,
   aboutCompany,
   audience,
+	problemList,
 	author,
   caseTimeline,
   contact,
@@ -77,24 +78,27 @@ const IndexPage = () => {
       </TrackedScreen>
 
       <TrackedScreen id="problem">
-        <BasicSection id="problem" pageData={problem} grids={grids_4} />
+        <ListSection id="problem" pageData={problemList} />
+		{/*<BasicSection id="problem" pageData={problem} grids={grids_4} /> */}
       </TrackedScreen>
 
-		 <TrackedScreen id="audience">
+		{/*<TrackedScreen id="audience">
         <BasicSection pageData={audience} grids={grids_3} />
-      </TrackedScreen>
+      </TrackedScreen>*/}
 
       <TrackedScreen id="pricing">
         <Pricing id="pricing" pageData={pricing} selectedTariff={selectedTariff} handleClick={handleClick} onBuyClick={handlePricingBuyClick} />
       </TrackedScreen>
 
+      <TrackedScreen id="process">
+        <ListSection id="process" pageData={process} />
+      </TrackedScreen>
+
+
 		{/* <TrackedScreen id="for-business">
 				<BasicSection id="for-business" pageData={forBusiness} grids={grids_3} />
 			</TrackedScreen> */}
 
-      <TrackedScreen id="process">
-        <ListSection id="process" pageData={process} />
-      </TrackedScreen>
 
       <TrackedScreen id="reviews">
         <Reviews id="reviews" pageData={reviews} />
@@ -121,7 +125,7 @@ const IndexPage = () => {
         <BasicSection id="writing-system" pageData={writingSystemSection} grids={grids_3} />
       </TrackedScreen> */}
 
-      <FAQ id="faq" pageData={faq} />
+		{/*<FAQ id="faq" pageData={faq} />*/}
 
 		{/* <TrackedScreen id="about-company">
         <Author pageData={author} grids={grids_3} />

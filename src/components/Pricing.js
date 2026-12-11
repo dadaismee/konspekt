@@ -127,13 +127,13 @@ const Pricing = ({ pageData, id, handleClick, selectedTariff, onBuyClick }) => {
 									</TariffDescription>
 					{/*<ExampleTitle>{tariff.exampleTitle}</ExampleTitle> */}
 								</VertFlex>
-									{/*Boolean(tariff.exampleLink) ? (
+									{Boolean(tariff.exampleLink) ? (
 									<a href={tariff.exampleLink} target="_blank" rel="noopener noreferrer" style={{ display: "block", height: "100%", width: "100%" }}>
 										<Image height="100%" width="100%" src={tariff.exampleGif}/>
 									</a>
 								) : (
 									<Image height="100%" width="100%" src={tariff.exampleGif}/>
-								) */}
+								) }
             </TariffHeader>
 
 
@@ -182,7 +182,7 @@ const Pricing = ({ pageData, id, handleClick, selectedTariff, onBuyClick }) => {
 
       {/* <Button fontSize='32px'>Полное сравнение тарифов</Button> */}
 
-	  	{Boolean(buttonText) && <div style={{ marginTop: "10px"}}><Button fontSize="32px" to={buttonTo}>{buttonText}</Button></div>}
+	  	{Boolean(buttonText) && <div style={{ marginTop: "10px"}}><Button fontSize="32px" to={'#form'}>{buttonText}</Button></div>}
 
       {Boolean(asterisk) && (
         <Asterisk
@@ -272,7 +272,7 @@ const TariffCard = styled(motion.div)`
 const TariffHeader = styled.div`
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 10px;
 
   @media (max-width: 640px) {
     gap: 15px;
