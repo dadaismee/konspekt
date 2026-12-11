@@ -257,7 +257,7 @@ export const pricing = {
 			exampleGif: "/video/agent_present.gif",
       oldPrice: "",
       priceExpiry: "",
-      to: "https://vsblog.netlify.app/projects/timeline",
+      to: "https://vsblog.netlify.app/projects/ai-agent",
      	buyButtonText: "Читать кейс",
       buyButtonColor: "var(--main)",
 			exampleTitle: "",
