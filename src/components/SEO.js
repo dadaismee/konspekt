@@ -2,7 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet';
 import { useSiteMetadata } from '../hooks/useSiteMetadata';
 
-const SEO = ({ title, description, keywords, pathname, children }) => {
+const SEO = ({ title, description, keywords, pathname, schemaType = "Course", children }) => {
   const {
     title: defaultTitle,
     description: defaultDescription,
@@ -35,7 +35,7 @@ const SEO = ({ title, description, keywords, pathname, children }) => {
       <script type="application/ld+json">{`
         {
           "@context": "https://schema.org",
-          "@type": "Course",
+          "@type": "${schemaType}",
           "name": "${seo.title}",
           "description": "${seo.description}",
           "provider": {
