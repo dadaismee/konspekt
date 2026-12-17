@@ -72,7 +72,7 @@ export const SmallerText = styled(motion.p)`
 
 export const BoldSmallerText = styled(motion.p)`
   color: var(--text);
-  font-size: 32px;
+  font-size: 24px;
   line-height: 105%;
 	font-family: 'Coolvetica' !important;
   /* margin-bottom: 10px; */
