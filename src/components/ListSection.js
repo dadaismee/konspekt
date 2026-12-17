@@ -144,3 +144,15 @@ const Note = styled.div`
   line-height: 115%;
   color: var(--text);
 `;
+
+export const Grid = styled.div`
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--flex-gap);
+
+  @media (max-width: ${mediaQueries.phone}) {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+`;
